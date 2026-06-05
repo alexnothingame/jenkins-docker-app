@@ -12,7 +12,7 @@ pipeline {
 
                 sshPublisher(publishers: [
                     sshPublisherDesc(
-                        configName: 'remote-server',
+                        configName: 'Prog',
                         transfers: [
                             sshTransfer(
                                 sourceFiles: '**/*',
